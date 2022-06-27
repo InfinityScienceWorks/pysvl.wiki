@@ -26,7 +26,7 @@ pysvl has three submodules, namely
     this module is used for fast calculations
     > import pysvl.realtime
 
-3. _**vehicle**_
+3. ## _**vehicle**_
     this module is loaded when you import pysvl.vehicle <br>
     this module has preset flight data and other data related to rockets and space vehicle 
     > import pysvl.vehicle
