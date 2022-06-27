@@ -9,6 +9,10 @@ this is pysvl wiki, learn how to use it. <br>
 learn it's functions and classes. <br>
 see examples, take out most of pysvl <br>
 
+## links
+
+- [getting started with pysvl](https://github.com/InfinityScienceWorks/pysvl/wiki/getting-started)
+
 ----
 
 > other links related to pysvl
