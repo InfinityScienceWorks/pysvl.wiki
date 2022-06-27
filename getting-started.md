@@ -16,16 +16,17 @@ to install pysvl ( [see pypi](https://pypi.org/project/pysvl/) )
 
 pysvl has three submodules, namely
 
-1. ## main
-    this module is loaded when you import pysvl
+1. ## _**main**_
+    this module is loaded when you import pysvl <br>
     this is the main module
     > import pysvl
 
-2. ## realtime
-    this module is loaded when you import pysvl.realtime
-    this 
+2. ##  _**realtime**_
+    this module is loaded when you import pysvl.realtime <br>
+    this module is used for fast calculations
     > import pysvl.realtime
 
-3. ## vehicle
-    this module is loaded when you import pysvl
+3. _**vehicle**_
+    this module is loaded when you import pysvl.vehicle <br>
+    this module has preset flight data and other data related to rockets and space vehicle 
     > import pysvl.vehicle
