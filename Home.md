@@ -25,4 +25,5 @@ see examples, take out most of pysvl <br>
 
 - [NASA's rocket guide k-12](https://www.grc.nasa.gov/www/k-12/rocket/guided.htm)
 - [courses at NPTEL](https://nptel.ac.in/courses)
+- [Boston University physics demo room](https://physics.bu.edu/~duffy/)
 - [physics by UF professor Tomoyuki Nakayama ](https://www.phys.ufl.edu/~nakayama/teaching.htm)
