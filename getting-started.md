@@ -39,8 +39,8 @@ pysvl has three submodules, namely
 to know version of your pysvl library, run this code
 
 > import pysvl <br>
-> print(pysvl.__version__)
+> print(pysvl.&#95;&#95;version&#95;&#95;)
 
-use
+or use to get version as string
 
-> pysvl.__version__ 
+> pysvl.&#95;&#95;version&#95;&#95;
