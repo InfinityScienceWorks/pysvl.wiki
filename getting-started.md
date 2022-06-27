@@ -44,3 +44,12 @@ to know version of your pysvl library, run this code
 or use to get version as string
 
 > pysvl.&#95;&#95;version&#95;&#95;
+
+
+----
+
+## updating pysvl
+
+to update your pysvl library, run this command
+
+> pip install pysvl --upgrade
