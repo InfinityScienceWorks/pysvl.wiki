@@ -28,5 +28,19 @@ pysvl has three submodules, namely
 
 3. ## _**vehicle**_
     this module is loaded when you import pysvl.vehicle <br>
-    this module has preset flight data and other data related to rockets and space vehicle 
+    this module has preset flight data and other data related to rockets and space vehicles 
     > import pysvl.vehicle
+
+
+----
+
+## getting version
+
+to know version of your pysvl library, run this code
+
+> import pysvl <br>
+> print(pysvl.__version__)
+
+use
+
+> pysvl.__version__ 
