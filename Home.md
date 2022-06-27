@@ -27,3 +27,9 @@ see examples, take out most of pysvl <br>
 - [courses at NPTEL](https://nptel.ac.in/courses)
 - [Boston University physics demo room](https://physics.bu.edu/~duffy/)
 - [physics by UF professor Tomoyuki Nakayama ](https://www.phys.ufl.edu/~nakayama/teaching.htm)
+
+----
+
+*current version* ▶️ ```1.0.0``` 
+
+```1.0.1``` ▶️ launching soon
