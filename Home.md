@@ -32,4 +32,4 @@ see examples, take out most of pysvl <br>
 
 *current version* ▶️ ```1.0.0``` 
 
-```1.0.1``` ▶️ launching soon
+```1.0.1``` ▶️ launching before mid 2023
